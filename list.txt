@@ -1,0 +1,133 @@
+ Volume in drive C is Win10X64
+ Volume Serial Number is 22F1-AB5C
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard
+
+12/10/2026  17:49    <DIR>          .
+12/10/2026  17:49    <DIR>          ..
+12/07/2026  12:48    <DIR>          .github
+12/07/2026  20:34                46 .gitignore
+12/07/2026  12:48    <DIR>          app
+12/07/2026  12:48                73 build.gradle
+12/07/2026  12:48    <DIR>          gradle
+12/07/2026  12:48                84 gradle.properties
+12/07/2026  20:34             8,714 gradlew
+12/07/2026  20:34             2,848 gradlew.bat
+12/10/2026  17:49                 0 list.txt
+12/07/2026  20:34             4,020 README-fa.md
+12/07/2026  12:48               325 settings.gradle
+               8 File(s)         16,110 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\.github
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:48    <DIR>          workflows
+               0 File(s)              0 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\.github\workflows
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  20:34             1,231 build.yml
+               1 File(s)          1,231 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:48               553 build.gradle
+12/07/2026  12:48    <DIR>          src
+               1 File(s)            553 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app\src
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:48    <DIR>          main
+               0 File(s)              0 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app\src\main
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:50             2,005 AndroidManifest.xml
+12/07/2026  12:48    <DIR>          java
+12/07/2026  12:48    <DIR>          res
+               1 File(s)          2,005 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app\src\main\java
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:48    <DIR>          com
+               0 File(s)              0 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app\src\main\java\com
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:48    <DIR>          netguard
+               0 File(s)              0 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app\src\main\java\com\netguard
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:50    <DIR>          app
+               0 File(s)              0 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app\src\main\java\com\netguard\app
+
+12/07/2026  12:50    <DIR>          .
+12/07/2026  12:50    <DIR>          ..
+12/07/2026  12:49               775 BlockStore.java
+12/07/2026  12:49               695 BootReceiver.java
+12/07/2026  12:49             1,682 Fa.java
+12/07/2026  12:49             3,288 Jalali.java
+12/07/2026  12:50            30,851 MainActivity.java
+12/07/2026  12:49             3,060 NetGuardVpnService.java
+12/07/2026  12:49             2,509 PackageStore.java
+12/07/2026  12:49             3,175 UsageHelper.java
+               8 File(s)         46,035 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app\src\main\res
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:48    <DIR>          drawable
+12/07/2026  12:48    <DIR>          values
+               0 File(s)              0 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app\src\main\res\drawable
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:48               491 ic_launcher.xml
+               1 File(s)            491 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\app\src\main\res\values
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  12:48               117 strings.xml
+               1 File(s)            117 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\gradle
+
+12/07/2026  12:48    <DIR>          .
+12/07/2026  12:48    <DIR>          ..
+12/07/2026  20:34    <DIR>          wrapper
+               0 File(s)              0 bytes
+
+ Directory of C:\Kaveh\NetGuard-project-v2\NetGuard\gradle\wrapper
+
+12/07/2026  20:34    <DIR>          .
+12/07/2026  20:34    <DIR>          ..
+12/07/2026  20:34            43,453 gradle-wrapper.jar
+12/07/2026  20:34               250 gradle-wrapper.properties
+               2 File(s)         43,703 bytes
+
+     Total Files Listed:
+              23 File(s)        110,245 bytes
+              44 Dir(s)     202,850,304 bytes free
